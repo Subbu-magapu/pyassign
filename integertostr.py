@@ -1,7 +1,7 @@
 x = (input("enter a value:"))
 
-y=type(x)
-print(y)
+a=type(x)
+print(a)
 
-z= int(x)
-print(z)
+b= int(x)
+print(b)
